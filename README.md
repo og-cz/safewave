@@ -12,7 +12,7 @@ Built using Human-Computer Interaction (HCI) principles, SafeWave focuses on del
 
 The goal of SafeWave is to improve situational awareness, reduce response time, and empower communities with accessible disaster preparedness tools, particularly for residents living in flood-prone areas.
 
-This project was developed as part of the final requirement for the course **Introduction to Human-Computer Interaction (HCI)** at **National University – Manila**.
+> This project was developed as part of the final requirement for the course **Introduction to Human-Computer Interaction (HCI)**
 
 ---
 
