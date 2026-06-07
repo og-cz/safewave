@@ -1,0 +1,242 @@
+.dashboard-section-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 1.5rem 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dashboard-section-title span.updated {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #718096;
+}
+
+/* Alert Banner */
+.alert-banner {
+  background: rgba(226, 109, 92, 0.15);
+  border: 1px solid rgba(226, 109, 92, 0.4);
+  border-radius: 23px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.alert-banner__icon {
+  background: #c53030;
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.alert-banner__content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #c53030;
+}
+
+.alert-banner__close {
+  background: transparent;
+  border: none;
+  color: #c53030;
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Weather Widget */
+.weather-widget {
+  background: linear-gradient(145deg, #1A365D, #2B6CB0);
+  border-radius: 16px;
+  padding: 1.25rem;
+  color: white;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 15px rgba(43, 108, 176, 0.2);
+}
+
+.weather-widget__header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.weather-widget__icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.weather-widget__location {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.weather-widget__warning {
+  font-size: 0.75rem;
+  color: #FBD38D;
+  font-weight: 600;
+}
+
+.weather-widget__stats {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 12px;
+  padding: 0.75rem;
+}
+
+.weather-widget__stat {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Flood Risk List */
+.flood-risk-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.flood-risk-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7fafc;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.flood-risk-item__name {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: #2d3748;
+}
+
+.flood-risk-item__level {
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px;
+  color: white;
+}
+
+.risk-critical { background: #9B2C2C; }
+.risk-danger { background: #E53E3E; }
+.risk-high { background: #DD6B20; }
+.risk-mod { background: #D69E2E; }
+.risk-low { background: #38A169; }
+.risk-normal { background: #319795; }
+
+/* Interactive Map */
+.interactive-map {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #e2e8f0;
+  margin-bottom: 1rem;
+}
+
+.interactive-map img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.interactive-map__overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle, rgba(0,0,0,0) 40%, rgba(0,0,0,0.1) 100%);
+  pointer-events: none;
+}
+
+.interactive-map__tooltip {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+}
+
+.interactive-map__controls {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.interactive-map__btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.9);
+  border: none;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #2d3748;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  pointer-events: auto;
+}
+
+.map-legend {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.map-legend__item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.map-legend__color {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+
+.map-legend__color--danger { background: #E53E3E; }
+.map-legend__color--critical { background: #DD6B20; }
+.map-legend__color--warning { background: #D69E2E; }
+.map-legend__color--normal { background: #38A169; }

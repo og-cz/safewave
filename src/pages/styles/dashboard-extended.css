@@ -1,0 +1,446 @@
+/* Rainfall Page Widgets */
+.rainfall-warning-banner {
+  display: flex;
+  align-items: center;
+  background-color: #EBF5FC;
+  border: 1px solid #D0E8F7;
+  border-radius: 16px;
+  padding: 12px 16px;
+  margin: 16px 12px;
+  gap: 12px;
+}
+.warning-banner__icon {
+  font-size: 20px;
+  color: #008BEA;
+}
+.warning-banner__text {
+  font-size: 13px;
+  color: #1A547A;
+  line-height: 1.4;
+  margin: 0;
+}
+.rainfall-weather-widget {
+  background: linear-gradient(135deg, #74C0FC 0%, #A5D8FF 100%);
+  border-radius: 28px;
+  padding: 24px;
+  margin: 0 12px 16px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(116, 192, 252, 0.2);
+}
+.weather-icon-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.weather-temp {
+  font-size: 56px;
+  font-weight: 700;
+  margin: 8px 0 0 0;
+  line-height: 1;
+}
+.weather-widget__right {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 80px;
+}
+.weather-date {
+  font-size: 13px;
+  opacity: 0.9;
+}
+.weather-location {
+  font-size: 16px;
+  font-weight: 700;
+}
+.air-quality-card {
+  background: linear-gradient(180deg, #4A7A96 0%, #7098B0 100%);
+  border-radius: 24px;
+  padding: 16px;
+  margin: 0 12px 16px 12px;
+  color: #ffffff;
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 16px;
+  opacity: 0.95;
+}
+.aq-grid {
+  display: flex;
+  gap: 12px;
+}
+.aq-col {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 14px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #2b2b2b;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.col-icon {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+.col-value {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #1A1A1A;
+}
+.unit {
+  font-size: 14px;
+  font-weight: 500;
+}
+.unit-small {
+  font-size: 10px;
+  font-weight: 500;
+}
+.col-label {
+  font-size: 10px;
+  color: #7A7A7A;
+  text-align: center;
+  font-weight: 500;
+}
+.forecast-card {
+  background-color: #A9BCC7;
+  border-radius: 24px;
+  padding: 20px 16px;
+  margin: 0 12px 16px 12px;
+  color: #2F3E46;
+}
+.forecast-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+}
+.forecast-grid {
+  display: flex;
+  justify-content: space-between;
+}
+.forecast-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.day-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4F5E66;
+}
+.day-icon {
+  font-size: 18px;
+}
+.day-temp {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Flood Report Widgets */
+.report-trigger-card {
+  background-color: #ECF5FC;
+  border-radius: 18px;
+  padding: 24px;
+  margin: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+.plus-btn {
+  width: 44px;
+  height: 44px;
+  border: 2px solid #008BEA;
+  border-radius: 50%;
+  background: transparent;
+  color: #008BEA;
+  font-size: 24px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.report-trigger-text {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0B2B5C;
+  margin: 0;
+}
+.flood-summary-row, .centers-summary-row {
+  display: flex;
+  gap: 12px;
+  margin: 0 12px 16px 12px;
+}
+.summary-card {
+  flex: 1;
+  border-radius: 16px;
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.card--reports, .card--open {
+  border: 1px solid #74C0FC;
+  background-color: #F3F9FE;
+  color: #0F5B8B;
+}
+.card--affected, .card--full {
+  border: 1px solid #FFA8A8;
+  background-color: #FFF5F5;
+  color: #C92A2A;
+}
+.sum-icon {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+.sum-value {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0 0 2px 0;
+}
+.sum-label {
+  font-size: 11px;
+  font-weight: 500;
+  margin: 0;
+  opacity: 0.85;
+}
+.flood-reports-container, .evac-list-card {
+  background-color: #EBF5FC;
+  border-radius: 20px;
+  margin: 0 12px 16px 12px;
+  overflow: hidden;
+}
+.reports-header-bar {
+  background: linear-gradient(90deg, #FFE3A3 0%, #FFF3D6 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+}
+.reports-header-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2F2F2F;
+  margin: 0;
+}
+.reports-header-badge {
+  font-size: 10px;
+  background-color: #ffffff;
+  color: #555555;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+.reports-content-body {
+  padding: 16px;
+}
+.search-filter-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 0 12px;
+}
+.search-input-wrapper {
+  flex: 1;
+  position: relative;
+}
+.search-input {
+  width: 100%;
+  border-radius: 20px;
+  border: 1px solid #BEE3F8;
+  padding: 8px 36px 8px 16px;
+  font-size: 13px;
+  outline: none;
+}
+.search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #888888;
+}
+.filter-btn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #BEE3F8;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.tags-row {
+  margin-bottom: 16px;
+  padding: 0 12px;
+}
+.tag-badge {
+  background-color: #0A3C60;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.report-item, .evac-item {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 0 12px 16px 12px;
+}
+.border-top {
+  border-top: 1.5px solid #D2E7F5;
+  border-radius: 0;
+  margin: 0;
+}
+.report-item-title, .evac-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0A3C60;
+  margin: 0 0 8px 0;
+}
+.report-badges-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.item-badge, .evac-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+.badge--district {
+  background-color: #FFF3E0;
+  color: #E65100;
+}
+.badge--water-level {
+  background-color: #E3F2FD;
+  color: #1565C0;
+}
+.report-details-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.details-row {
+  display: flex;
+  align-items: center;
+  background-color: #F8F9FA;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+.details-icon {
+  font-size: 16px;
+  margin-right: 8px;
+}
+.details-label {
+  flex: 1;
+  font-size: 12px;
+  color: #555555;
+  font-weight: 500;
+}
+.details-number {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0A3C60;
+}
+
+/* Evacuation Centers Specific */
+.evac-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.badge--recommended {
+  background-color: #FFF3CD;
+  color: #856404;
+}
+.badge--open {
+  background-color: #D4EDDA;
+  color: #155724;
+}
+.badge--full-tag {
+  background-color: #F8D7DA;
+  color: #721C24;
+}
+.evac-subtitle {
+  font-size: 11px;
+  color: #7B8A99;
+  margin: 0 0 12px 0;
+}
+.evac-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.progress-bar-container {
+  flex: 1;
+  height: 8px;
+  background-color: #E2ECF5;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  border-radius: 4px;
+}
+.progress-fill--green {
+  background-color: #28A745;
+}
+.progress-fill--orange {
+  background-color: #FD7E14;
+}
+.progress-fill--red {
+  background-color: #DC3545;
+}
+.progress-stats {
+  font-size: 11px;
+  font-weight: 500;
+  color: #4F5E66;
+}
+.directions-btn {
+  background-color: #0B2B5C;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 2px 4px rgba(11, 43, 92, 0.15);
+}
+.directions-btn:hover {
+  background-color: #0056B3;
+}
+.nav-arrow {
+  font-size: 10px;
+}
+
+.evac-page { padding: 0 1.25rem 2rem; }
+.evac-tabs { margin-bottom: 1.5rem; }
+.evac-title--spaced { margin-top: 2rem; }
+.progress-fill--40 { width: 40%; }
+.progress-fill--80 { width: 80%; }
+.progress-fill--100 { width: 100%; }

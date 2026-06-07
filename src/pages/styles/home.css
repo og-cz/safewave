@@ -1,0 +1,226 @@
+/* Homepage — section order matches Figma node 11:482 */
+
+.home-page {
+  background: #fff;
+  padding-bottom: 74px;
+}
+
+.home-alert {
+  margin: 15px 16px 0;
+  padding: 9px 14px;
+  background: #f3d7c9;
+  border: 0.7px solid #f39285;
+  border-radius: 19px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.home-alert__icon {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 50%;
+  background: #bf0f18;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.home-alert__title {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 24px;
+  color: #bf0f18;
+}
+
+.home-alert__meta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 2px;
+}
+
+.home-alert__badge {
+  background: #bf0f18;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 0 10px;
+  border-radius: 22px;
+  height: 19px;
+  line-height: 19px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.home-alert__river {
+  font-size: 14px;
+  line-height: 24px;
+  color: #bf0f18;
+}
+
+.home-section-title {
+  margin: 18px 17px 8px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #364153;
+}
+
+.home-districts {
+  display: flex;
+  gap: 12px;
+  padding: 0 14px;
+  margin-bottom: 12px;
+}
+
+.home-district {
+  flex: 1;
+  max-width: 117px;
+  height: 80px;
+  border-radius: 20px;
+  padding: 18px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 0.7px solid;
+  box-sizing: border-box;
+}
+
+.home-district--high {
+  background: #f3d7c9;
+  border-color: #f39285;
+}
+
+.home-district--mod {
+  background: #fee6c0;
+  border-color: #faba55;
+}
+
+.home-district--norm {
+  background: #e1ffe3;
+  border-color: #b6e196;
+}
+
+.home-district__name {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: #364153;
+  text-align: center;
+}
+
+.home-district__level {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 16px;
+  text-align: center;
+}
+
+.home-district--high .home-district__level {
+  color: #bf0f18;
+}
+
+.home-district--mod .home-district__level {
+  color: #faba55;
+}
+
+.home-district--norm .home-district__level {
+  color: #b6e196;
+}
+
+.home-map {
+  margin: 0 14px;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 155px;
+  background: #e8f5fc;
+}
+
+.home-map img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.home-legend {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 19px 4px;
+  flex-wrap: wrap;
+}
+
+.home-legend__item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9px;
+  line-height: 13.5px;
+  color: #6a7282;
+}
+
+.home-legend__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 20px;
+  padding: 8px 25px 24px;
+}
+
+.home-card {
+  background: #f9fafb;
+  border: 1.4px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 17px 12px 16px;
+  text-align: center;
+  min-height: 141px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-card__icon img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.home-card__title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 27px;
+  color: #101828;
+}
+
+.home-card__sub {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4a5565;
+  margin-top: auto;
+}

@@ -1,0 +1,169 @@
+.rivers-page {
+  background: #f2f6fa;
+  padding-bottom: 74px;
+}
+
+.rivers-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 104px;
+  background: #00a0ff;
+  padding: 8px 18px;
+  margin-top: -2px;
+}
+
+.rivers-tabs button {
+  color: #1e2939;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.rivers-tabs button.active,
+.rivers-tabs__active {
+  border-bottom: 2px solid #1e2939;
+}
+
+.rivers-advisory {
+  margin: 16px;
+  background: #fffad1;
+  border-radius: 30px;
+  padding: 20px 16px 16px;
+  position: relative;
+}
+
+.rivers-advisory__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.rivers-advisory__head img {
+  width: 25px;
+  height: 25px;
+}
+
+.rivers-advisory__title {
+  font-size: 12px;
+  color: #8a6000;
+}
+
+.rivers-advisory__badge {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  background: rgba(244, 197, 66, 0.4);
+  color: #6a4800;
+  font-size: 8px;
+  padding: 8px 7px;
+  border-radius: 999px;
+}
+
+.rivers-advisory p {
+  font-size: 8px;
+  line-height: 16px;
+  text-align: center;
+  color: #000;
+  max-width: 316px;
+  margin: 0 auto;
+}
+
+.rivers-weather {
+  display: flex;
+  gap: 10px;
+  padding: 0 27px;
+  margin: 12px 0;
+}
+
+.rivers-weather__card {
+  flex: 1;
+  background: rgba(249, 195, 148, 0.35);
+  border-radius: 20px;
+  padding: 5px 8px 8px;
+  text-align: center;
+  min-height: 57px;
+}
+
+.rivers-weather__card img {
+  width: 20px;
+  height: 20px;
+  margin: 0 auto 4px;
+}
+
+.rivers-weather__val {
+  font-size: 9px;
+  color: #5a3e00;
+}
+
+.rivers-weather__lbl {
+  font-size: 8px;
+  color: #9e7a00;
+}
+
+.river-basin {
+  margin: 0 17px 14px;
+  background: #d1e9fa;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.river-basin__head {
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #364153;
+}
+
+.river-basin--marikina .river-basin__head {
+  background: linear-gradient(90deg, #f8e8e8, #ec8d8f);
+}
+
+.river-basin--pasig .river-basin__head {
+  background: linear-gradient(90deg, #f8e8e8, #ecd98d);
+}
+
+.river-basin__track {
+  margin: 0 21px 12px;
+  height: 17px;
+  background: #fff;
+  border-radius: 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.river-basin__fill {
+  height: 100%;
+  border-radius: 100px;
+}
+
+.river-basin__fill--high { background: #fa9393; width: 85%; }
+.river-basin__fill--mod { background: #fff9ae; width: 70%; }
+.river-basin__fill--norm { background: #b6e196; width: 55%; }
+
+.river-station {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 21px 10px;
+  font-size: 12px;
+}
+
+.river-station--secondary {
+  padding-top: 0;
+  font-size: 12px;
+  color: #364153;
+}
+
+.river-station__badge {
+  font-size: 8px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 18px;
+}
+
+.badge-high { background: #fa9393; }
+.badge-mod { background: #fff9ae; }
+.badge-norm { background: #b6e196; }

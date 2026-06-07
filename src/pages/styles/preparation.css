@@ -1,0 +1,127 @@
+.prep-page {
+  padding-bottom: 74px;
+}
+
+.prep-title {
+  margin: 17px 22px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #364153;
+}
+
+.prep-readiness {
+  margin: 13px 22px;
+  padding: 12px 16px;
+  background: #e8f4f8;
+  border: 0.7px solid #00a0ff;
+  border-radius: 19px;
+}
+
+.prep-readiness h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #364153;
+}
+
+.prep-readiness p {
+  font-size: 11px;
+  font-weight: 300;
+  color: #364153;
+  margin-top: 2px;
+}
+
+.prep-progress {
+  margin: 0 36px 16px;
+  height: 12px;
+  background: #e8f5fc;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.prep-progress__bar {
+  width: 83%;
+  height: 100%;
+  background: #00a0ff;
+  border-radius: 20px;
+}
+
+.prep-columns {
+  display: flex;
+  gap: 11px;
+  padding: 0 16px;
+}
+
+.prep-col {
+  flex: 1;
+  background: rgba(187, 223, 248, 0.67);
+  border-radius: 30px;
+  padding: 17px 12px 20px;
+  min-height: 379px;
+}
+
+.prep-col h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #364153;
+  margin-bottom: 8px;
+}
+
+.prep-col h4 {
+  font-size: 13px;
+  font-weight: 500;
+  color: #364153;
+  margin-bottom: 12px;
+}
+
+.prep-item {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.prep-item__check {
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid #1e2939;
+  border-radius: 3px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.prep-item__text {
+  font-size: 12px;
+  line-height: 15px;
+  color: #364153;
+}
+
+.prep-item__text strong {
+  font-weight: 700;
+}
+
+.prep-tag {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 18px;
+  font-size: 8px;
+  font-weight: 700;
+  color: #1e2939;
+}
+
+.tag-supplies { background: #b6e196; }
+.tag-community { background: #fa9393; }
+.tag-comm { background: #fff9ae; }
+.tag-planning { background: #f9c394; }
+.tag-app { background: #fa9393; }
+.tag-property { background: #b6e196; }
+
+.prep-custom {
+  margin: 16px 12px 0;
+  padding: 24px;
+  background: rgba(232, 245, 252, 0.82);
+  border-radius: 30px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #364153;
+}

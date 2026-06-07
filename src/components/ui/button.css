@@ -1,0 +1,47 @@
+.sw-btn {
+  height: 48px;
+  border-radius: 30px;
+  font-family: Inter, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.43px;
+  line-height: 24px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  border: 2px solid transparent;
+  transition: opacity 0.15s;
+}
+
+.sw-btn:active {
+  opacity: 0.9;
+}
+
+.sw-btn--full {
+  width: 100%;
+  max-width: 346px;
+}
+
+.sw-btn--primary {
+  background: #00a0ff;
+  color: #fff;
+  border-color: #00a0ff;
+}
+
+.sw-btn--outline {
+  background: #fff;
+  color: #00a0ff;
+  border-color: #c9e5f7;
+}
+
+.btn-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0 28px;
+  box-sizing: border-box;
+}

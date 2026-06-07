@@ -1,0 +1,68 @@
+.welcome {
+  background: #fff;
+  min-height: 874px;
+  position: relative;
+}
+
+.welcome .status-bar {
+  position: relative;
+  z-index: 2;
+}
+
+.welcome__bg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 469px;
+  background: url('/images/welcome-bg.svg') center bottom / cover no-repeat,
+    linear-gradient(0deg, #fafbfc 28%, #cde7f7 60%, #b1daf4 85%, #a7d6f3 100%);
+  pointer-events: none;
+}
+
+.welcome__orb {
+  position: absolute;
+  left: 135px;
+  top: 173px;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #cce7f8 0%, rgba(255, 255, 255, 0) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.welcome__logo-wrap {
+  position: absolute;
+  left: 57px;
+  top: 173px;
+  width: 287px;
+  height: 228px;
+  z-index: 2;
+}
+
+.welcome__logo-text {
+  width: 100%;
+  height: auto;
+  max-height: 228px;
+  object-fit: contain;
+  object-position: left top;
+}
+
+.welcome__logo-icon {
+  position: absolute;
+  left: 47px;
+  top: -14px;
+  width: 195px;
+  height: 195px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.welcome__actions {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 101px;
+  z-index: 3;
+}

@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+/jspm_packages
+
+# Optional npm cache directory
+.npm
+
+# Output/build directories
+dist
+dist-ssr
+build
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Local env files
+.env
+.env.*
+.env*.local
+!.env.example
+
+# Local Netlify folder
+.netlify
+
+# Local JSON Database
+db.json
+
+# Test coverage
+coverage
+
+# Tooling caches
+.cache
+.eslintcache
+
+# Editor settings
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Local databases
+*.sqlite
+*.sqlite3
