@@ -37,25 +37,25 @@ SafeWave was designed to address these challenges by providing a centralized and
 
 # Key Features
 
-### 🌊 Flood Monitoring
+### Flood Monitoring
 Monitor nearby flood conditions through simplified visual dashboards and community-generated reports.
 
-### 🌦 Rainfall Forecasting
+### Rainfall Forecasting
 View current weather conditions, rainfall intensity, and upcoming forecasts to anticipate potential flooding.
 
-### 📋 Disaster Preparedness Checklist
+### Disaster Preparedness Checklist
 Create and manage a personalized checklist containing emergency supplies, evacuation plans, and preparedness tasks.
 
-### 📍 Evacuation Center Recommendations
+### Evacuation Center Recommendations
 Locate nearby evacuation centers and view important information such as distance, availability, and status.
 
-### 🚨 Emergency Hotlines
+### Emergency Hotlines
 Access critical emergency contact numbers including local disaster response agencies and rescue services.
 
-### 📢 Community Flood Reporting
+### Community Flood Reporting
 Submit real-time flood observations and help improve community awareness through crowd-sourced reporting.
 
-### 👤 User Profile Management
+### User Profile Management
 Manage personal information to receive more relevant alerts and location-based recommendations.
 
 ---
